@@ -1,0 +1,18 @@
+#EXTM3U
+# Playlist de démonstration de Zap : uniquement des contenus libres ou des flux de test publics.
+# Films : (c) Blender Foundation, licence Creative Commons Attribution (CC BY) - https://www.blender.org/about/projects/
+# Flux : flux de test publics de Mux, Apple et Unified Streaming.
+#EXTINF:-1 tvg-id="bbb" tvg-chno="1" tvg-logo="https://kira35s.github.io/zap-privacy/demo/bbb.png" group-title="Flux de test",Big Buck Bunny (HLS)
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="bipbop" tvg-chno="2" tvg-logo="https://kira35s.github.io/zap-privacy/demo/bipbop.png" group-title="Flux de test",Apple Bip Bop (HLS)
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="live" tvg-chno="3" tvg-logo="https://kira35s.github.io/zap-privacy/demo/live.png" group-title="Flux de test",Unified Streaming Live
+https://demo.unified-streaming.com/k8s/live/stable/scte35.isml/.m3u8
+#EXTINF:-1 tvg-logo="https://kira35s.github.io/zap-privacy/demo/sintel.jpg" group-title="Films libres (Blender)",Sintel (2010)
+https://download.blender.org/durian/movies/Sintel.2010.1080p.mkv
+#EXTINF:-1 tvg-logo="https://kira35s.github.io/zap-privacy/demo/tears-of-steel.jpg" group-title="Films libres (Blender)",Tears of Steel (2012)
+https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov
+#EXTINF:-1 tvg-logo="https://kira35s.github.io/zap-privacy/demo/elephants-dream.jpg" group-title="Films libres (Blender)",Elephants Dream (2006)
+https://download.blender.org/ED/elephantsdream-720-h264-st-aac.mov
+#EXTINF:-1 tvg-logo="https://kira35s.github.io/zap-privacy/demo/blender-reel.jpg" group-title="Films libres (Blender)",Blender Demo Reel (2013)
+https://download.blender.org/demo/movies/Blender_reel_2013.mov
